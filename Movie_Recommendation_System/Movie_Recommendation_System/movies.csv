@@ -1,0 +1,101 @@
+movie_id,title,genre,description
+1,The Dark Knight,Action Crime Drama,A gritty superhero battle against chaos crime and the Joker in Gotham city.
+2,Inception,Action Sci-Fi Thriller,A thief who steals corporate secrets through dream sharing technology is given an inverse task.
+3,Interstellar,Sci-Fi Adventure Drama,A team of explorers travel through a wormhole in space to ensure humanity survival.
+4,The Hangover,Comedy,Three buddies wake up from a bachelor party in Las Vegas with no memory of the previous night.
+5,Superbad,Comedy,Two co-dependent high school seniors are forced to deal with separation anxiety after a party goes wrong.
+6,The Conjuring,Horror Mystery Thriller,Paranormal investigators work to help a family terrorized by a dark presence in their farmhouse.
+7,A Quiet Place,Horror Sci-Fi Drama,A family must navigate their lives in silence to avoid mysterious creatures that hunt by sound.
+8,Avengers: Endgame,Action Sci-Fi Adventure,The remaining Avengers must assemble once more to undo the damage caused by Thanos.
+9,Toy Story,Animation Comedy Family,A cowboy doll is profoundly threatened and jealous when a new spaceman figure replaces him.
+10,Finding Nemo,Animation Adventure Family,A clownfish searches for his missing son across the ocean with the help of a forgetful companion.
+11,The Matrix,Action Sci-Fi,A computer hacker learns from mysterious rebels about the true nature of his reality and his role in the war against its controllers.
+12,Gladiator,Action Adventure Drama,A former Roman General sets out to exact vengeance against the corrupt emperor who murdered his family and sent him into slavery.
+13,Avatar,Action Sci-Fi Adventure,A paraplegic Marine dispatched to the moon Pandora on a unique mission becomes torn between following his orders and protecting the world he feels is his home.
+14,Titanic,Romance Drama,A seventeen-year-old aristocrat falls in love with a kind but poor artist aboard the luxurious ill-fated R.M.S. Titanic.
+15,The Notebook,Romance Drama,A poor yet passionate young man falls in love with a rich young woman giving her a sense of freedom but they are soon separated because of their social differences.
+16,La La Land,Romance Comedy Musical,While navigating their careers in Los Angeles a pianist and an actress fall in love while attempting to reconcile their aspirations for the future.
+17,Step Brothers,Comedy,Two aimless middle-aged losers still living at home are forced against their will to become roommates when their parents marry.
+18,Anchorman,Comedy,A top-rated news anchorman in San Diego finds his position threatened by the arrival of an ambitious new female co-anchor.
+19,Get Out,Horror Mystery Thriller,A young African-American visits his white girlfriend's parents for the weekend where his simmering uneasiness about their reception eventually reaches a boiling point.
+20,It,Horror,In the summer of 1989 a group of bullied kids band together to destroy a shape-shifting monster which disguises itself as a clown and preys on the children of their small town.
+21,Spirited Away,Animation Adventure Fantasy,During her family's move to the suburbs a sullen 10-year-old girl wanders into a world ruled by gods witches and spirits and where humans are changed into beasts.
+22,Shrek,Animation Comedy Fantasy,An ogre in order to regain his swamp travels with a loud donkey to rescue a princess from a dragon and face a scheming lord.
+23,The Lion King,Animation Adventure Drama,A young lion prince flees his kingdom after the murder of his father only to learn the true meaning of responsibility and bravery.
+24,Spider-Man: Into the Spider-Verse,Animation Action Adventure,Teen Miles Morales becomes the Spider-Man of his universe and must join with five spider-powered individuals from other dimensions to stop a threat for all realities.
+25,Dune,Sci-Fi Adventure,A brilliant and gifted young man born into a great destiny must travel to the most dangerous planet in the universe to ensure the future of his family and his people.
+26,The Martian,Sci-Fi Adventure Drama,An astronaut becomes stranded on Mars after his team assumes him dead and must rely on his ingenuity to find a way to signal to Earth that he is alive.
+27,Arrival,Sci-Fi Mystery Thriller,A linguist works with the military to communicate with alien spacecraft that have touched down across the world before tensions lead to a global war.
+28,Knives Out,Comedy Mystery Crime,A detective investigates the death of the patriarch of an eccentric combative family.
+29,Zombieland,Comedy Horror Action,A shy student trying to reach his family in Ohio a gun-toting tough guy trying to find the last Twinkie and a pair of sisters join forces in a trek across a zombie-filled America.
+30,Crazy Rich Asians,Romance Comedy,This contemporary romantic comedy follows native New Yorker Rachel Chu as she accompanies her longtime boyfriend to his best friend's wedding in Singapore and discovers his family is unbelievably wealthy.
+31,The Shawshank Redemption,Drama,Over the course of several years two convicts form a friendship seeking consolation and eventually redemption through basic compassion.
+32,Forrest Gump,Drama Romance,The history of the United States from the 1950s to the 1970s unfolds from the perspective of an Alabama man with an IQ of 75 who longs on his childhood sweetheart.
+33,Pulp Fiction,Crime Drama,The lives of two mob hitmen a boxer a gangster and his wife and a pair of diner bandits intertwine in four tales of violence and redemption.
+34,Whiplash,Drama Music,A promising young drummer enrolls at a cut-throat music conservatory where his dreams of greatness are mentored by an instructor who will stop at nothing to realize a student's potential.
+35,Parasite,Thriller Drama,Greed and class discrimination threaten the newly formed symbiotic relationship between the wealthy Park family and the destitute Kim clan.
+36,The Godfather,Crime Drama,The aging patriarch of an organized crime dynasty transfers control of his clandestine empire to his reluctant son.
+37,Fight Club,Drama Thriller,An insomniac office worker and a devil-may-care soap maker form an underground fight club that evolves into something much more.
+38,The Lord of the Rings: The Fellowship of the Ring,Adventure Fantasy Action,A meek Hobbit from the Shire and eight companions set out on a journey to destroy the powerful One Ring and save Middle-earth from the Dark Lord Sauron.
+39,Star Wars: Episode IV - A New Hope,Action Adventure Sci-Fi,Luke Skywalker joins forces with a Jedi Knight a cocky pilot a Wookiee and two droids to save the galaxy from the Empire's world-destroying battle station.
+40,The Silence of the Lambs,Crime Drama Thriller,A young FBI cadet must receive the help of an incarcerated and manipulative cannibal killer to catch another serial killer who skins his victims.
+41,Se7en,Crime Drama Mystery,Two detectives a rookie and a veteran hunt a serial killer who uses the seven deadly sins as his motives.
+42,Goodfellas,Biography Crime Drama,The story of Henry Hill and his life in the mob covering his relationship with his wife Karen Hill and his mob partners Jimmy Conway and Tommy DeVito.
+43,The Matrix Reloaded,Action Sci-Fi,Neo and the rebel leaders estimate that they have 72 hours before 250000 probes discover Zion and destroy it and its inhabitants.
+44,The Prestige,Drama Mystery Sci-Fi,After a tragic accident two stage magicians in 1890s London engage in a battle to create the ultimate illusion while sacrificing everything they have to outwit each other.
+45,The Departed,Crime Drama Thriller,An undercover cop and a mole in the police attempt to identify each other while infiltrating an Irish gang in South Boston.
+46,The Usual Suspects,Crime Mystery Thriller,A sole survivor tells of the twisty events leading up to a horrific gun battle on a boat which began when five criminals met at a seemingly random police lineup.
+47,Terminator 2: Judgment Day,Action Sci-Fi,A cyborg identical to the one who failed to kill Sarah Connor must now protect her ten-year-old son John from a more advanced and powerful cyborg.
+48,Back to the Future,Adventure Comedy Sci-Fi,Marty McFly a 17-year-old high school student is accidentally sent 30 years into the past in a time-traveling DeLorean invented by his close friend the eccentric scientist Doc Brown.
+49,The Dark Knight Rises,Action Drama Thriller,Eight years after the Joker's reign of anarchy Batman with the help of the enigmatic Catwoman is forced from his exile to save Gotham City from the brutal guerrilla terrorist Bane.
+50,Alien,Horror Sci-Fi,The crew of a commercial spacecraft encounter a deadly lifeform after investigating an unknown transmission on a distant planet.
+51,The Shining,Horror Drama,A family heads to an isolated hotel for the winter where a sinister presence influences the father into violence while his psychic son sees horrific forebodings from both past and future.
+52,Wall-E,Animation Adventure Family,In the distant future a small waste-collecting robot inadvertently embarks on a space journey that will ultimately decide the fate of mankind.
+53,Up,Animation Adventure Comedy,78-year-old Carl Fredricksen travels to Paradise Falls in his house equipped with thousands of balloons inadvertently taking a young stowaway.
+54,Ratatouille,Animation Adventure Comedy,A rat who can cook makes an unusual alliance with a young kitchen worker at a famous restaurant in Paris.
+55,Coco,Animation Adventure Family,Aspiring musician Miguel confronted with his family's ancestral ban on music enters the Land of the Dead to find his great-great-grandfather a legendary singer.
+56,Inside Out,Animation Adventure Comedy,After a young girl is uprooted from her Midwest life and moved to San Francisco her emotions - Joy Fear Anger Disgust and Sadness - conflict on how best to navigate a new city house and school.
+57,Mad Max: Fury Road,Action Adventure Sci-Fi,In a post-apocalyptic wasteland a woman rebels against a tyrannical ruler in search for her homeland with the aid of a group of female prisoners a psychotic worshiper and a drifter named Max.
+58,John Wick,Action Crime Thriller,An ex-hitman comes out of retirement to track down the gangsters that killed his dog and took everything from him.
+59,Spider-Man: No Way Home,Action Adventure Sci-Fi,With Spider-Man's identity now revealed Peter asks Doctor Strange for help. When a spell goes wrong dangerous foes from other worlds start to appear forcing Peter to discover what it truly means to be Spider-Man.
+60,Iron Man,Action Adventure Sci-Fi,After being held captive in an Afghan cave billionaire engineer Tony Stark creates a unique weaponized suit of armor to fight evil.
+61,Logan,Action Drama Sci-Fi,In a future where mutants are nearly extinct an elderly and weary Logan leads a quiet life. But when Charles Xavier asks him to protect a young mutant girl he must unlock his claws for one final mission.
+62,Die Hard,Action Thriller,A New York City police officer tries to save his estranged wife and several others taken hostage by terrorists during a Christmas party at the Nakatomi Plaza in Los Angeles.
+63,Mean Girls,Comedy,Cady Heron is a hit with The Plastics the A-list girl clique at her new school until she makes the mistake of falling for Aaron Samuels the ex-boyfriend of alpha Plastic Regina George.
+64,Dumb and Dumber,Comedy,After a woman leaves a briefcase at the airport terminal two unintelligent friends go on a road trip across the country to Aspen to return it.
+65,Groundhog Day,Comedy Fantasy Romance,A narcissistic TV weatherman finds himself inexplicably living the same day over and over again while covering the annual Groundhog Day event in Punxsutawney Pennsylvania.
+66,The Mask,Comedy Action Fantasy,Bank clerk Stanley Ipkiss is transformed into a manic superhero when he wears a mysterious ancient Norse mask.
+67,Psycho,Horror Mystery Thriller,A Phoenix secretary embezzles 40000 dollars from her employer's client goes on the run and checks into a remote motel run by a young man under the domination of his mother.
+68,Hereditary,Horror Drama Mystery,A grieving family is haunted by tragic and disturbing occurrences after the death of their secretive grandmother unraveling dark ancestral secrets.
+69,The Exorcist,Horror,When a 12-year-old girl is possessed by a mysterious entity her mother seeks the help of two priests to save her daughter through an exorcism.
+70,Halloween,Horror Thriller,Fifteen years after murdering his sister on Halloween night Michael Myers escapes from a mental hospital and returns to the small town of Haddonfield to strike again.
+71,Pride and Prejudice,Romance Drama,Sparks fly when spirited Elizabeth Bennet meets the single rich and proud Mr. Darcy. But Mr. Darcy reluctantly finds himself falling in love with a woman beneath his class.
+72,About Time,Romance Drama Fantasy,At the age of 21 Tim discovers he can travel in time and change what happens and has happened in his own life. His decision to make his world a better place by getting a girlfriend turns out to be trickier than you would think.
+73,500 Days of Summer,Romance Comedy Drama,An offbeat romantic comedy about a woman who doesn't believe true love exists and the young man who falls hopelessly in love with her.
+74,Before Sunrise,Romance Drama,A young man and woman meet on a train in Europe and wind up spending one romantic night together walking around Vienna knowing it will be their only night together.
+75,Amelie,Romance Comedy,Amelie is an innocent and naive girl in Paris with her own sense of justice. She decides to help those around her and along the way discovers true love.
+76,How to Train Your Dragon,Animation Action Adventure,A hapless young Viking aspires to hunt dragons but becomes the unlikely friend of a young dragon himself and learns there may be more to the creatures than he assumed.
+77,Frozen,Animation Adventure Comedy,When the newly crowned Queen Elsa accidentally uses her power to turn things into ice to curse her home in infinite winter her sister Anna teams up with a mountain man his playful reindeer and a snowman to change the weather.
+78,Shutter Island,Mystery Thriller,In 1954 a U.S. Marshal investigates the disappearance of a murderer who escaped from a hospital for the criminally insane on Shutter Island.
+79,Joker,Crime Drama Thriller,A mentally troubled comedian is mistreated and isolated by society embarking on a downward spiral of revolution and bloody crime in a decaying Gotham City.
+80,The Wolf of Wall Street,Biography Comedy Crime,Based on the true story of Jordan Belfort from his rise to a wealthy stockbroker living the high life to his fall involving crime corruption and the federal government.
+81,Blade Runner 2049,Action Drama Sci-Fi,A new blade runner LAPD Officer K unearths a long-buried secret that has the potential to plunge what is left of society into chaos.
+82,Gravity,Sci-Fi Thriller,Two astronauts work together to survive after an unexpected accident leaves them stranded in deep space with no connection to Earth.
+83,2001: A Space Odyssey,Sci-Fi,After uncovering a mysterious artifact buried beneath the Lunar surface a spacecraft is sent to Jupiter to find its origins controlled by a rogue artificial intelligence system named HAL.
+84,Ex Machina,Sci-Fi Drama Thriller,A young programmer is selected to participate in a ground-breaking experiment in synthetic intelligence by evaluating the human qualities of a highly advanced humanoid alien robot.
+85,Ghostbusters,Comedy Fantasy,Three eccentric parapsychologists start a ghost-catching business in New York City stumbling into a battle against an ancient evil god.
+86,The Truman Show,Comedy Drama,An insurance salesman discovers his entire life is actually a secretly recorded reality television show broadcast 24 hours a day to the entire world.
+87,The Grand Budapest Hotel,Comedy Adventure,A writer relates his adventures at a renowned European resort hotel between the first and second World Wars with a legendary concierge.
+88,The Great Gatsby,Drama Romance,A writer and Wall Street trader becomes fascinated by the mysterious past and lavish lifestyle of his neighbor a wealthy man named Jay Gatsby.
+89,A Beautiful Mind,Biography Drama,After John Nash a brilliant but asocial mathematician accepts secret work in cryptography his life takes a turn into a nightmarish struggle against mental illness.
+90,The Social Network,Biography Drama,As Harvard student Mark Zuckerberg creates the social networking site that would become known as Facebook he is sued by the twins who claimed he stole their idea and by the co-founder who was later squeezed out.
+91,Schindler's List,Biography Drama History,In German-occupied Poland during World War II industrialist Oskar Schindler gradually becomes concerned for his Jewish workforce after witnessing their persecution by the Nazis.
+92,Zootopia,Animation Adventure Comedy,In a city of anthropomorphic animals a rookie bunny cop and a cynical con artist fox must work together to uncover a conspiracy involving missing predators.
+93,Monsters Inc.,Animation Adventure Comedy,In order to power their city monsters must scare children so they scream. However the monsters are terribly afraid of the children and chaos ensues when a tiny girl accidentally wanders into their world.
+94,Finding Dory,Animation Adventure Comedy,The friendly but forgetful blue tang fish Dory begins a search for her long-lost parents and everyone learns a few things about the true meaning of family along the way.
+95,Saving Private Ryan,Action Drama War,Following the Normandy Landings a group of U.S. soldiers go behind enemy lines to retrieve a paratrooper whose brothers have been killed in action.
+96,Jurassic Park,Action Adventure Sci-Fi,A pragmatic paleontologist visiting an almost complete theme park is tasked with protecting a couple of kids after a power failure causes the park's cloned dinosaurs to run loose.
+97,The Green Mile,Crime Drama Fantasy,The lives of guards on Death Row are affected by one of their charges: a black man accused of child murder and rape yet who has a mysterious miraculous healing gift.
+98,Good Will Hunting,Drama,A touching story of a math genius working as a janitor at MIT who receives emotional guidance from a psychologist to realize his true potential.
+99,The Truman Show,Comedy Drama,An insurance salesman discovers his entire life is actually a reality television show broadcast 24 hours a day to the entire world.
+100,Aladdin,Animation Adventure Comedy,A kind-hearted street urchin and a power-hungry Grand Vizier vie for a magic lamp that has the power to make their deepest wishes come true.
